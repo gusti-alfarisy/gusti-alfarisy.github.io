@@ -13,6 +13,7 @@ toc: true
 ## Kelas A
 
 Senin 14 Desember 2026 - KalimantanBio
+
 | Group | Jam Mulai | Jam Selesai |
 |:-----:|:----------:|:------------:|
 | 4 | 12:00 | 12:30 |
@@ -20,7 +21,9 @@ Senin 14 Desember 2026 - KalimantanBio
 | 2 | 13:00 | 13:30 |
 | 1 | 13:30 | 14:00 |
 
+
 Senin 14 Desember 2026 - SmartSoilIoT
+
 | Group | Jam Mulai | Jam Selesai |
 |:-----:|:----------:|:------------:|
 | 1 | 14:00 | 14:30 |
@@ -29,6 +32,7 @@ Senin 14 Desember 2026 - SmartSoilIoT
 | 4 | 15:30 | 16:00 |
 
 Selasa 15 Desember 2026 - SmartSoilIoT
+
 | Group | Jam Mulai | Jam Selesai |
 |:-----:|:----------:|:------------:|
 | 5 | 16:00 | 16:30 |
